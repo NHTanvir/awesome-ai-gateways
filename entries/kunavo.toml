@@ -1,0 +1,14 @@
+name = "Kunavo"
+url = "https://kunavo.com"
+kind = "relay"
+openai_compatible = true
+providers = ["openai", "anthropic"]
+open_source = false
+self_hostable = false
+pricing = "paid"
+operator = "DaoWorks Limited"
+terms_url = "https://kunavo.com/legal/terms"
+pricing_url = "https://kunavo.com/pricing"
+blurb = "Prepaid API for GPT and Claude with daily spend reports for each API key."
+pick_when = "You give each project a separate key and need to export monthly costs by key as CSV."
+maintainer = false
