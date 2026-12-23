@@ -3,7 +3,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from common import ROOT
+from common import ROOT, load_entries
 from conftest import HOSTED, SELF_HOSTED, hosted, write_entry
 from render import item, main, outputs
 
@@ -21,7 +21,8 @@ def test_real_data_renders_sections_in_kind_order() -> None:
         readme.index(f"## {t}") for t in ("Self-Hosted Gateways", "Hosted Gateways", "Routers")
     ]
     assert order == sorted(order)
-    assert "## API Relays" not in readme
+    has_relay = any(entry["kind"] == "relay" for entry in load_entries(ROOT))
+    assert ("## API Relays" in readme) == has_relay
 
 
 def test_hosted_item_names_operator() -> None:
