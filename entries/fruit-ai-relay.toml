@@ -1,0 +1,15 @@
+name = "Fruit AI Relay"
+url = "https://www.cscxigua.com"
+repo = ""
+kind = "relay"
+openai_compatible = true
+providers = ["anthropic", "openai", "google", "deepseek"]
+open_source = false
+self_hostable = false
+pricing = "paid"
+operator = "Fruit Mall (cscxigua.com)"
+terms_url = "https://www.cscxigua.com/terms.html"
+pricing_url = "https://www.cscxigua.com/pricing"
+blurb = "Paid API relay giving one key access to Claude, GPT, Gemini and DeepSeek via OpenAI- and Anthropic-compatible endpoints."
+pick_when = "You want one prepaid key that works with OpenAI SDK clients and Claude Code alike."
+maintainer = false
