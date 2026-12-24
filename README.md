@@ -14,13 +14,14 @@ Gateways, routers and relays that put many model providers behind one API. Each 
 
 Reviewed within 48 hours. No referral links. One entry per PR.
 
-**16 entries.** Links last checked on 2026-12-21.
+**19 entries.** Links last checked on 2026-12-21.
 
 ## Contents
 
 - [Self-Hosted Gateways](#self-hosted-gateways)
 - [Hosted Gateways](#hosted-gateways)
 - [Routers](#routers)
+- [API Relays](#api-relays)
 - [For AI Agents](#for-ai-agents)
 - [Guides](#guides)
 - [Limits](#limits)
@@ -45,6 +46,7 @@ Gateways you run yourself: one API in front of many model providers, with keys, 
 Gateways run as a service by a named company. You keep your own provider keys or buy through them.
 
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Hosted gateway with caching, rate limits, logs and fallbacks in front of your provider keys. Pick it when you already use Cloudflare and want logs and caching without a server. closed source, OpenAI-compatible, freemium, operated by Cloudflare, Inc.
+- [MartLLM](https://martllm.com) - Open model market for chat, image, video and speech that quotes the hard maximum cost of a request. Pick it when you need media generation inside a known per-request cost ceiling. closed source, OpenAI-compatible, paid, operated by MartLLM, Inc.
 - [Portkey](https://portkey.ai) - Hosted version of the Portkey gateway with observability, prompt management and guardrails. Pick it when you want the Portkey gateway plus logs and governance without hosting it. closed source, OpenAI-compatible, freemium, operated by Portkey, Inc.
 - [Vercel AI Gateway](https://vercel.com/ai-gateway) - Hosted gateway with one key for many providers, budgets, fallbacks and usage tracking. Pick it when you deploy on Vercel or use the AI SDK. closed source, OpenAI-compatible, freemium, operated by Vercel Inc.
 
@@ -55,6 +57,13 @@ Pick the model for each request by cost, quality or rules. Hosted routers must n
 - [Not Diamond](https://www.notdiamond.ai) - Hosted model router that recommends the best model for each prompt. Pick it when you want a learned router choosing between models you already pay for. closed source, freemium, operated by Not Diamond, Inc.
 - [OpenRouter](https://openrouter.ai) - Hosted API that routes to hundreds of models from many providers with one key and one bill. Pick it when you want many models through one account without running anything. closed source, OpenAI-compatible, freemium, operated by OpenRouter, Inc.
 - [vLLM Semantic Router](https://vllm-sr.ai) - Chooses a model per request from the prompt's meaning, in front of vLLM or other endpoints. Pick it when you serve several models and want each request sent to the right one. Apache-2.0, self-hostable, OpenAI-compatible, free.
+
+## API Relays
+
+Resell access to several providers' models behind one key and one bill. Every relay names its operator, terms and pricing.
+
+- [AIGROW](https://aigrow.gg) - Independent reseller of Claude, GPT, Gemini and Grok on prepaid credit, with a public price list in JSON. Pick it when you want several makers' models on one prepaid key, or an upstream whose prices a New API panel can import. closed source, OpenAI-compatible, paid, operated by PeakCore LLC.
+- [Kunavo](https://kunavo.com) - Prepaid API for GPT and Claude with daily spend reports for each API key. Pick it when you give each project a separate key and need to export monthly costs by key as CSV. closed source, OpenAI-compatible, paid, operated by DaoWorks Limited.
 
 ## For AI Agents
 

@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-21",
-  "count": 16,
+  "count": 19,
   "gateways": [
     {
       "slug": "ai-panel",
@@ -24,6 +24,33 @@
       "health": "unchecked",
       "blurb": "Self-hosted Go and React gateway that puts OpenAI and Anthropic APIs behind one relay with key-pool failover.",
       "pick_when": "You want a self-hosted relay with upstream key failover and prepaid usage billing."
+    },
+    {
+      "slug": "aigrow",
+      "name": "AIGROW",
+      "url": "https://aigrow.gg",
+      "repo": null,
+      "kind": "relay",
+      "openai_compatible": true,
+      "providers": [
+        "anthropic",
+        "openai",
+        "google",
+        "xai",
+        "moonshotai",
+        "alibaba"
+      ],
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "paid",
+      "operator": "PeakCore LLC",
+      "terms_url": "https://aigrow.gg/terms",
+      "pricing_url": "https://aigrow.gg/ai-api",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Independent reseller of Claude, GPT, Gemini and Grok on prepaid credit, with a public price list in JSON.",
+      "pick_when": "You want several makers' models on one prepaid key, or an upstream whose prices a New API panel can import."
     },
     {
       "slug": "apache-apisix",
@@ -156,6 +183,29 @@
       "pick_when": "Your company already uses Kong for its APIs."
     },
     {
+      "slug": "kunavo",
+      "name": "Kunavo",
+      "url": "https://kunavo.com",
+      "repo": null,
+      "kind": "relay",
+      "openai_compatible": true,
+      "providers": [
+        "openai",
+        "anthropic"
+      ],
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "paid",
+      "operator": "DaoWorks Limited",
+      "terms_url": "https://kunavo.com/legal/terms",
+      "pricing_url": "https://kunavo.com/pricing",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Prepaid API for GPT and Claude with daily spend reports for each API key.",
+      "pick_when": "You give each project a separate key and need to export monthly costs by key as CSV."
+    },
+    {
       "slug": "litellm",
       "name": "LiteLLM",
       "url": "https://docs.litellm.ai/docs/",
@@ -181,6 +231,33 @@
       "health": "ok",
       "blurb": "Proxy server and SDK that put 100+ model providers behind one OpenAI-style API with keys and budgets.",
       "pick_when": "You want the widest provider coverage in a gateway you run."
+    },
+    {
+      "slug": "martllm",
+      "name": "MartLLM",
+      "url": "https://martllm.com",
+      "repo": "https://github.com/AL-Global-Org/martllm",
+      "kind": "hosted-gateway",
+      "openai_compatible": true,
+      "providers": [
+        "openai",
+        "anthropic",
+        "google",
+        "deepseek",
+        "kling",
+        "elevenlabs"
+      ],
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "paid",
+      "operator": "MartLLM, Inc.",
+      "terms_url": "https://martllm.com/terms",
+      "pricing_url": "https://martllm.com/pricing",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Open model market for chat, image, video and speech that quotes the hard maximum cost of a request.",
+      "pick_when": "You need media generation inside a known per-request cost ceiling."
     },
     {
       "slug": "new-api",
