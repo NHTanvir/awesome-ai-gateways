@@ -1,0 +1,14 @@
+name = "AIGROW"
+url = "https://aigrow.gg"
+kind = "relay"
+openai_compatible = true
+providers = ["anthropic", "openai", "google", "xai", "moonshotai", "alibaba"]
+open_source = false
+self_hostable = false
+pricing = "paid"
+operator = "PeakCore LLC"
+terms_url = "https://aigrow.gg/terms"
+pricing_url = "https://aigrow.gg/ai-api"
+blurb = "Independent reseller of Claude, GPT, Gemini and Grok on prepaid credit, with a public price list in JSON."
+pick_when = "You want several makers' models on one prepaid key, or an upstream whose prices a New API panel can import."
+maintainer = false
