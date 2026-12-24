@@ -10,5 +10,5 @@ operator = "MartLLM, Inc."
 terms_url = "https://martllm.com/terms"
 pricing_url = "https://martllm.com/llm-api-pricing"
 blurb = "Marketplace where sellers compete on price for text, image, video and audio models behind one key."
-pick_when = "You want the cheapest live offer on a model and a quote of the exact cost before the request runs."
+pick_when = "You want the cheapest live offer on a model and a price quote before the request runs."
 maintainer = false
