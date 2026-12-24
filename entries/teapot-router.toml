@@ -1,0 +1,15 @@
+name = "Teapot Router"
+url = "https://teapotrouter.com"
+repo = ""
+kind = "relay"
+openai_compatible = true
+providers = ["openai", "anthropic"]
+open_source = false
+self_hostable = false
+pricing = "paid"
+operator = "Teapot Router"
+terms_url = "https://teapotrouter.com/terms"
+pricing_url = "https://teapotrouter.com/pricing"
+blurb = "Hosted relay that puts GPT and Claude family models behind one key with public per-request cost records."
+pick_when = "You want usage-based access to GPT and Claude family models for coding agents with itemized cost records."
+maintainer = false
