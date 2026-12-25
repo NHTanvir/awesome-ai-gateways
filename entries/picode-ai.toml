@@ -1,0 +1,14 @@
+name = "PiCode AI"
+url = "https://picode.ai"
+kind = "relay"
+openai_compatible = false
+providers = ["anthropic", "openai", "google", "xai", "deepseek", "moonshotai"]
+open_source = false
+self_hostable = false
+pricing = "paid"
+operator = "上海星造万物科技有限公司"
+terms_url = "https://picode.ai/terms"
+pricing_url = "https://picode.ai/pricing"
+blurb = "Prepaid API relay for Claude, GPT, Gemini and other coding models, with unified access, usage metering and per-key billing."
+pick_when = "You want one prepaid API for several coding-model providers with usage tracked by API key."
+maintainer = false
