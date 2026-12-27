@@ -1,0 +1,12 @@
+name = "Kaeso"
+url = "https://kaeso.app"
+repo = "https://github.com/logicplanes/kaeso"
+kind = "self-hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "gemini", "elevenlabs", "vllm", "ollama", "lm-studio", "llama-cpp"]
+open_source = true
+self_hostable = true
+pricing = "free"
+blurb = "Self-hosted Rust gateway so apps keep an OpenAI, Anthropic, Gemini, or ElevenLabs SDK and change the base URL and key."
+pick_when = "You want a self-hosted gateway with hard or soft budgets, SSO, roles, audit logs, and request logs."
+maintainer = false
