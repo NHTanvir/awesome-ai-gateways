@@ -1,0 +1,15 @@
+name = "Outrun"
+url = "https://outrun.to"
+repo = "https://github.com/OutrunAIAPI"
+kind = "hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "deepseek"]
+open_source = false
+self_hostable = false
+pricing = "paid"
+operator = "Outrun LLC"
+terms_url = "https://outrun.to/terms"
+pricing_url = "https://outrun.to/pricing"
+blurb = "Prepaid AI API with one key for 100+ text, image, video and speech models at published per-model prices."
+pick_when = "You want one prepaid key for many models and no subscription."
+maintainer = false
