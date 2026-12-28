@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-21",
-  "count": 20,
+  "count": 21,
   "gateways": [
     {
       "slug": "ai-panel",
@@ -181,6 +181,35 @@
       "health": "ok",
       "blurb": "Envoy-based API gateway with AI plugins for proxying, caching and token rate limits.",
       "pick_when": "You already run Kubernetes ingress and want AI features in it."
+    },
+    {
+      "slug": "kaeso",
+      "name": "Kaeso",
+      "url": "https://kaeso.app",
+      "repo": "https://github.com/logicplanes/kaeso",
+      "kind": "self-hosted-gateway",
+      "openai_compatible": true,
+      "providers": [
+        "openai",
+        "anthropic",
+        "gemini",
+        "elevenlabs",
+        "vllm",
+        "ollama",
+        "lm-studio",
+        "llama-cpp"
+      ],
+      "open_source": true,
+      "license": null,
+      "self_hostable": true,
+      "pricing": "free",
+      "operator": null,
+      "terms_url": null,
+      "pricing_url": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Self-hosted Rust gateway so apps keep an OpenAI, Anthropic, Gemini, or ElevenLabs SDK and change the base URL and key.",
+      "pick_when": "You want a self-hosted gateway with hard or soft budgets, SSO, roles, audit logs, and request logs."
     },
     {
       "slug": "kong-ai-gateway",
