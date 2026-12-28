@@ -1,0 +1,15 @@
+name = "CoderPlan"
+url = "https://coderplan.ai"
+repo = ""
+kind = "relay"
+openai_compatible = true
+providers = ["openai", "anthropic"]
+open_source = false
+self_hostable = false
+pricing = "paid"
+operator = "CoderPlan"
+terms_url = "https://coderplan.ai/terms"
+pricing_url = "https://coderplan.ai/pricing"
+blurb = "Hosted relay covering 51 Claude and GPT family models with cache-optimized pricing for coding agents."
+pick_when = "You run coding agents for hours daily and want cache-optimized usage pricing at 1 CNY = 1 USD."
+maintainer = false
