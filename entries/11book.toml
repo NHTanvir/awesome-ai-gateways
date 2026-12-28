@@ -1,0 +1,15 @@
+name = "11book"
+url = "https://11book.ai"
+repo = ""
+kind = "relay"
+openai_compatible = true
+providers = ["openai", "anthropic"]
+open_source = false
+self_hostable = false
+pricing = "paid"
+operator = "11book"
+terms_url = "https://11book.ai/terms"
+pricing_url = "https://11book.ai/pricing"
+blurb = "Hosted relay giving one key for 33 Claude and GPT family models via OpenAI- and Anthropic-compatible APIs."
+pick_when = "You want one key for both Claude and GPT family models with a public machine-readable pricing page."
+maintainer = false
