@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "count": 22,
   "gateways": [
     {
@@ -14,14 +14,14 @@
         "anthropic"
       ],
       "open_source": true,
-      "license": null,
+      "license": "MIT",
       "self_hostable": true,
       "pricing": "free",
       "operator": null,
       "terms_url": null,
       "pricing_url": null,
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Self-hosted Go and React gateway that puts OpenAI and Anthropic APIs behind one relay with key-pool failover.",
       "pick_when": "You want a self-hosted relay with upstream key failover and prepaid usage billing."
     },
@@ -48,7 +48,7 @@
       "terms_url": "https://aigrow.gg/terms",
       "pricing_url": "https://aigrow.gg/ai-api",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Independent reseller of Claude, GPT, Gemini and Grok on prepaid credit, with a public price list in JSON.",
       "pick_when": "You want several makers' models on one prepaid key, or an upstream whose prices a New API panel can import."
     },
@@ -153,7 +153,7 @@
       "terms_url": "https://getheli.ru/legal/terms",
       "pricing_url": "https://getheli.ru/pricing",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "OpenAI-compatible relay for chat, image, video and audio models from several providers, paid in rubles.",
       "pick_when": "You want one OpenAI-compatible key for models from several providers and payment in rubles."
     },
@@ -200,14 +200,14 @@
         "llama-cpp"
       ],
       "open_source": true,
-      "license": null,
+      "license": "MIT",
       "self_hostable": true,
       "pricing": "free",
       "operator": null,
       "terms_url": null,
       "pricing_url": null,
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Self-hosted Rust gateway so apps keep an OpenAI, Anthropic, Gemini, or ElevenLabs SDK and change the base URL and key.",
       "pick_when": "You want a self-hosted gateway with hard or soft budgets, SSO, roles, audit logs, and request logs."
     },
@@ -264,7 +264,7 @@
       "terms_url": "https://kosareva.cloud/legal/dogovor-oferta/",
       "pricing_url": "https://kosareva.cloud/prices/",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Prepaid API for text, image, video and speech models with a public per-model price list in rubles.",
       "pick_when": "You pay in rubles by Russian card, SBP or company invoice and want a spend limit on each key."
     },
@@ -287,7 +287,7 @@
       "terms_url": "https://kunavo.com/legal/terms",
       "pricing_url": "https://kunavo.com/pricing",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Prepaid API for GPT and Claude with daily spend reports for each API key.",
       "pick_when": "You give each project a separate key and need to export monthly costs by key as CSV."
     },
@@ -342,7 +342,7 @@
       "terms_url": "https://martllm.com/terms",
       "pricing_url": "https://martllm.com/llm-api-pricing",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Marketplace where sellers compete on price for text, image, video and audio models behind one key.",
       "pick_when": "You want the cheapest live offer on a model and a price quote before the request runs."
     },
@@ -497,7 +497,7 @@
       "terms_url": "https://portkey.ai/terms",
       "pricing_url": "https://portkey.ai/pricing",
       "maintainer": false,
-      "health": "ok",
+      "health": "broken",
       "blurb": "Hosted version of the Portkey gateway with observability, prompt management and guardrails.",
       "pick_when": "You want the Portkey gateway plus logs and governance without hosting it."
     },

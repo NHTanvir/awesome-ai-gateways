@@ -1,38 +1,68 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "entries": {
+    "ai-panel": {
+      "license": "MIT",
+      "pushed_at": "2026-12-19T16:06:16Z",
+      "state": "ok"
+    },
+    "aigrow": {
+      "operator_found": true,
+      "state": "ok"
+    },
     "apache-apisix": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T05:11:57Z",
+      "pushed_at": "2026-12-28T10:02:52Z",
       "state": "ok"
     },
     "bifrost": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T10:00:00Z",
+      "pushed_at": "2026-12-28T14:50:23Z",
       "state": "ok"
     },
     "cloudflare-ai-gateway": {
       "operator_found": true,
       "state": "ok"
     },
+    "heli": {
+      "operator_found": true,
+      "state": "ok"
+    },
     "higress": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-10T09:31:52Z",
+      "pushed_at": "2026-12-24T06:59:44Z",
+      "state": "ok"
+    },
+    "kaeso": {
+      "license": "MIT",
+      "pushed_at": "2026-12-28T14:13:05Z",
       "state": "ok"
     },
     "kong-ai-gateway": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-15T15:04:06Z",
+      "pushed_at": "2026-12-25T07:17:52Z",
+      "state": "ok"
+    },
+    "kosareva-cloud": {
+      "operator_found": true,
+      "state": "ok"
+    },
+    "kunavo": {
+      "operator_found": true,
       "state": "ok"
     },
     "litellm": {
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-21T09:47:19Z",
+      "pushed_at": "2026-12-28T15:05:18Z",
+      "state": "ok"
+    },
+    "martllm": {
+      "operator_found": true,
       "state": "ok"
     },
     "new-api": {
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-21T09:07:12Z",
+      "pushed_at": "2026-12-28T13:56:18Z",
       "state": "ok"
     },
     "not-diamond": {
@@ -55,7 +85,9 @@
     },
     "portkey": {
       "operator_found": true,
-      "state": "ok"
+      "state": "broken",
+      "note": "https://portkey.ai/pricing: HTTP 404",
+      "broken_runs": 1
     },
     "portkey-gateway": {
       "license": "MIT",
@@ -68,7 +100,7 @@
     },
     "vllm-semantic-router": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T09:37:19Z",
+      "pushed_at": "2026-12-28T12:49:54Z",
       "state": "ok"
     }
   }
