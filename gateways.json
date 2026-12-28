@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-21",
-  "count": 21,
+  "count": 22,
   "gateways": [
     {
       "slug": "ai-panel",
@@ -237,6 +237,36 @@
       "health": "ok",
       "blurb": "AI plugins for the Kong API gateway: multi-provider proxy, prompt guards and token limits.",
       "pick_when": "Your company already uses Kong for its APIs."
+    },
+    {
+      "slug": "kosareva-cloud",
+      "name": "kosareva.cloud",
+      "url": "https://kosareva.cloud",
+      "repo": null,
+      "kind": "relay",
+      "openai_compatible": true,
+      "providers": [
+        "openai",
+        "anthropic",
+        "google",
+        "xai",
+        "deepseek",
+        "qwen",
+        "moonshotai",
+        "minimax",
+        "mistral"
+      ],
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "paid",
+      "operator": "Kosareva Cloud LLC",
+      "terms_url": "https://kosareva.cloud/legal/dogovor-oferta/",
+      "pricing_url": "https://kosareva.cloud/prices/",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Prepaid API for text, image, video and speech models with a public per-model price list in rubles.",
+      "pick_when": "You pay in rubles by Russian card, SBP or company invoice and want a spend limit on each key."
     },
     {
       "slug": "kunavo",

@@ -14,7 +14,7 @@ Gateways, routers and relays that put many model providers behind one API. Each 
 
 Reviewed within 48 hours. No referral links. One entry per PR.
 
-**21 entries.** Links last checked on 2026-12-21.
+**22 entries.** Links last checked on 2026-12-21.
 
 ## Contents
 
@@ -65,6 +65,7 @@ Resell access to several providers' models behind one key and one bill. Every re
 
 - [AIGROW](https://aigrow.gg) - Independent reseller of Claude, GPT, Gemini and Grok on prepaid credit, with a public price list in JSON. Pick it when you want several makers' models on one prepaid key, or an upstream whose prices a New API panel can import. closed source, OpenAI-compatible, paid, operated by PeakCore LLC.
 - [Heli](https://getheli.ru) - OpenAI-compatible relay for chat, image, video and audio models from several providers, paid in rubles. Pick it when you want one OpenAI-compatible key for models from several providers and payment in rubles. closed source, OpenAI-compatible, freemium, operated by Индивидуальный предприниматель Нагай Виталий Витальевич.
+- [kosareva.cloud](https://kosareva.cloud) - Prepaid API for text, image, video and speech models with a public per-model price list in rubles. Pick it when you pay in rubles by Russian card, SBP or company invoice and want a spend limit on each key. closed source, OpenAI-compatible, paid, operated by Kosareva Cloud LLC.
 - [Kunavo](https://kunavo.com) - Prepaid API for GPT and Claude with daily spend reports for each API key. Pick it when you give each project a separate key and need to export monthly costs by key as CSV. closed source, OpenAI-compatible, paid, operated by DaoWorks Limited.
 
 ## For AI Agents
