@@ -14,7 +14,7 @@ Gateways, routers and relays that put many model providers behind one API. Each 
 
 Reviewed within 48 hours. No referral links. One entry per PR.
 
-**22 entries.** Links last checked on 2026-12-28.
+**23 entries.** Links last checked on 2026-12-28.
 
 ## Contents
 
@@ -55,6 +55,7 @@ Gateways run as a service by a named company. You keep your own provider keys or
 
 Pick the model for each request by cost, quality or rules. Hosted routers must name their operator.
 
+- [free-ai-router](https://github.com/watata7/free-ai-router) - Stdlib-only Python CLI and library that fails over across free-tier AI APIs in priority order. Pick it when you want light work to run on free tiers without burning your main AI quota. open source, self-hostable, free.
 - [Not Diamond](https://www.notdiamond.ai) - Hosted model router that recommends the best model for each prompt. Pick it when you want a learned router choosing between models you already pay for. closed source, freemium, operated by Not Diamond, Inc.
 - [OpenRouter](https://openrouter.ai) - Hosted API that routes to hundreds of models from many providers with one key and one bill. Pick it when you want many models through one account without running anything. closed source, OpenAI-compatible, freemium, operated by OpenRouter, Inc.
 - [vLLM Semantic Router](https://vllm-sr.ai) - Chooses a model per request from the prompt's meaning, in front of vLLM or other endpoints. Pick it when you serve several models and want each request sent to the right one. Apache-2.0, self-hostable, OpenAI-compatible, free.
