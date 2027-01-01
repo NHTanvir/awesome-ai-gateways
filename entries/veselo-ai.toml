@@ -1,0 +1,15 @@
+name = "Veselo AI"
+url = "https://veselo.ai"
+repo = "https://github.com/KOLAYDER69/veselo-ai"
+kind = "hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "deepseek", "alibaba", "xai", "moonshot", "z-ai", "minimax", "cohere", "elevenlabs", "deepgram"]
+open_source = false
+self_hostable = false
+pricing = "paid"
+operator = "VSL Corp LLC"
+terms_url = "https://veselo.ai/en/legal/terms"
+pricing_url = "https://veselo.ai/en/models"
+blurb = "Hosted OpenAI- and Anthropic-compatible API for text, image, video and speech models, with an OAuth MCP server and MIT SDKs."
+pick_when = "You want one pay-as-you-go key for text, image, video and speech models."
+maintainer = true
