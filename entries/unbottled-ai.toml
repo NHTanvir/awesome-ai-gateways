@@ -1,0 +1,15 @@
+name = "unbottled.ai"
+url = "https://unbottled.ai/en-GLOBAL/docs/api"
+repo = "https://github.com/techfreaque/next-vibe"
+kind = "router"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "deepseek", "moonshot"]
+open_source = true
+self_hostable = true
+pricing = "freemium"
+operator = "Marcus Brandstätter"
+terms_url = "https://unbottled.ai/en-GLOBAL/story/terms-of-service"
+pricing_url = "https://unbottled.ai/en-GLOBAL/subscription/overview"
+blurb = "Hosted API for mainstream, open-weight and uncensored models, plus image, video and speech, in OpenAI and Anthropic format."
+pick_when = "You want uncensored and mainstream models behind one key, or to host the gateway yourself."
+maintainer = true
