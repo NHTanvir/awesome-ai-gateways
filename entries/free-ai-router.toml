@@ -1,0 +1,12 @@
+name = "free-ai-router"
+url = "https://github.com/watata7/free-ai-router"
+repo = "https://github.com/watata7/free-ai-router"
+kind = "router"
+openai_compatible = false
+providers = ["openai", "groq", "cloudflare", "google", "openrouter"]
+open_source = true
+self_hostable = true
+pricing = "free"
+blurb = "Stdlib-only Python CLI and library that fails over across free-tier AI APIs in priority order."
+pick_when = "You want light work to run on free tiers without burning your main AI quota."
+maintainer = false
