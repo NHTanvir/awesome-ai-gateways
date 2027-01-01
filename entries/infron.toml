@@ -1,0 +1,14 @@
+name = "Infron"
+url = "https://infron.ai"
+kind = "router"
+openai_compatible = true
+providers = ["openai", "google", "deepseek", "qwen"]
+open_source = false
+self_hostable = false
+pricing = "paid"
+operator = "CertainAI, Inc."
+terms_url = "https://infron.ai/terms-of-use"
+pricing_url = "https://infron.ai/models"
+blurb = "Routes requests for the same model across providers through an OpenAI-compatible API."
+pick_when = "You want to set the order of providers for each request and decide whether to allow fallback."
+maintainer = false
