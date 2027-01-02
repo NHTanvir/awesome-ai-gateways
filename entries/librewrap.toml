@@ -1,0 +1,12 @@
+name = "librewrap"
+url = "https://github.com/hzcht/librewrap"
+repo = "https://github.com/hzcht/librewrap"
+kind = "self-hosted-gateway"
+openai_compatible = true
+providers = ["openai", "openrouter", "groq", "google", "deepseek", "cohere", "kilo", "requesty", "heli", "neuralgate", "zveno", "pollinations", "ollama", "lm-studio"]
+open_source = true
+self_hostable = true
+pricing = "free"
+blurb = "Local Go proxy with sticky free-tier failover, integer-unit budget caps and per-request routing headers for coding agents."
+pick_when = "You want a single-binary OpenCode proxy that keeps free pools first and hard-stops paid spend."
+maintainer = false
